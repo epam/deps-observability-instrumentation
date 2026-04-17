@@ -1,0 +1,2 @@
+TRACE_ID_HEADER = "X-Trace-ID"
+TRACER_NAME = "DEPS Tracing"
