@@ -41,7 +41,7 @@ opentelemetry-semantic-conventions==0.60b0
 opentelemetry-util-http==0.60b0
 packaging==24.2
 pip==25.3
-protobuf==5.29.2
+protobuf==5.29.6
 psutil==5.9.8
 pycparser==2.23
 PyJWT==2.10.1
